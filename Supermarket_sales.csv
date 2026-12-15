@@ -1,0 +1,30 @@
+﻿                                                                                                                            Sales Tax Analysis,,,,,,,,,,,,
+Bill_ID,Date,Product,Category,Quantity,Price,GST_Rate,Total_Sales,GST_Amount,Final_Amount,,Sales Summary,Amount
+B001,01-12-2026,Rice,Grocery,2,100,0,200,0,200,,total sales,550
+B002,02-12-2026,Biscuits,Food,3,20,5,60,3,63,,total gst,34
+B003,03-12-2026,Soap,Personal Care,2,40,5,80,4,84,,total revenue,584
+B004,04-12-2026,Detergent,Household,1,150,18,150,27,177,,total quantity,10
+B005,05-12-2026,Milk,Dairy,2,30,0,60,0,60,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,Product Analysis:--,,,,,,,,,,,
+,Highest Selling Product,Rice,,,,,,,,,,
+,Lowest Selling Product,Biscuits,,,,,,,,,,
+,avg sales,110,,,,,,,,,Category Analysis,Amount
+,,,,,,,,,,,Grocery,200
+,,,,,,,,,,,Food,60
+,,,,,,,,,,,Personal Care,80
+,,,,,,,,,,,Household,150
+,,,,,,,,,,,Dairy,60
+,,,,,,,,,,,Category GST Analysis,
+,,,,,,,,,,,Grocery ,0
+,,,,,,,,,,,Food,3
+,,,,,,,,,,,Personal Care,4
+,,,,,,,,,,,Household,27
+,,,,,,,,,,,Dairy,0
+,,,,,,,,,,,,
+,,,,,,,,,,,Monthly Sales Analysis,
+,,,,,,,,,,,December,550
+,,,,,,,,,,,,
+,,,,,,,,,,,GST Percentage,6.18%
