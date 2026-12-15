@@ -1,0 +1,30 @@
+SUPERMARKET SALES TAX ANALYSIS REPORT
+-------------------------------------
+Total Sales: 550.0
+Total GST: 34.0
+Total Revenue: 584.0
+Total Quantity: 10
+Average Sales: 110.0
+GST Percentage: 6.18%
+
+Highest Selling Product: Rice
+Highest Sales Amount: 200.0
+Lowest Selling Product: Biscuits
+Lowest Sales Amount: 60.0
+
+CATEGORY-WISE SALES
+Grocery : 200.0
+Food : 60.0
+Personal Care : 80.0
+Household : 150.0
+Dairy : 60.0
+
+CATEGORY-WISE GST
+Grocery : 0.0
+Food : 3.0
+Personal Care : 4.0
+Household : 27.0
+Dairy : 0.0
+
+MONTHLY SALES
+12 : 550.0
